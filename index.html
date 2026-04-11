@@ -1,62 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N65F1Y7DKZ"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-N65F1Y7DKZ');
-    </script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rishikesh Giridhar | AI/ML Developer</title>
-
-    <link rel="icon" type="image/png" href="https://rishispace.vercel.app/logo-site.png">
-    <link rel="stylesheet" href="intro.css">
-
+    <title>Rishi's GitHub Space</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap');
+
+        :root {
+            --primary: #8b5cf6;
+            --secondary: #06b6d4;
         }
-        #rishispace-iframe {
+
+        body {
+            background-color: #030712;
+            color: #f3f4f6;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glow-text {
+            text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+        }
+
+        .animated-gradient {
+            background: linear-gradient(-45deg, #8b5cf6, #06b6d4, #3b82f6, #8b5cf6);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
-            border: none;
-            display: block;
+            z-index: -1;
+            opacity: 0.4;
+        }
+
+        .btn-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(139, 92, 246, 0.5);
+        }
+
+        .code-font {
+            font-family: 'Fira Code', monospace;
         }
     </style>
-
-    <meta name="description" content="Rishikesh Giridhar | AI/ML Developer. Hello there! I am Rishikesh, a passionate engineering student with a deep interest in Artificial Intelligence, Machine Learning, Networking, and Operating Systems.">
-    <meta name="keywords" content="Rishikesh Giridhar, AI developer, ML developer, portfolio">
-    <meta name="author" content="Rishikesh Giridhar">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Rishikesh Giridhar | AI/ML Developer">
-    <meta property="og:description" content="Explore AI/ML projects, blog posts, and connect with Rishikesh Giridhar.">
-    <meta property="og:url" content="https://rishisp.tech">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://rishispace.vercel.app/logo-site.png">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Rishikesh Giridhar | AI/ML Developer">
-    <meta name="twitter:description" content="Explore AI/ML projects, blog posts, and connect with Rishikesh Giridhar.">
-    <meta name="twitter:image" content="https://rishispace.vercel.app/logo-site.png">
-
-    <link rel="canonical" href="https://rishisp.tech/">
 </head>
-<body>
-    <iframe
-        id="rishispace-iframe"
-        src="https://rishispace.vercel.app/"
-        allowfullscreen>
-    </iframe>
+<body class="min-h-screen flex flex-col items-center justify-center p-6">
+
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main Container -->
+    <main class="max-w-3xl w-full glass rounded-3xl p-8 md:p-12 text-center relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute -top-24 -left-24 w-48 h-48 bg-purple-600/20 blur-[100px] rounded-full"></div>
+        <div class="absolute -bottom-24 -right-24 w-48 h-48 bg-cyan-600/20 blur-[100px] rounded-full"></div>
+
+        <!-- Header -->
+        <div class="mb-8 pt-4">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">
+                Welcome to <span class="text-transparent bg-clip-text animated-gradient">Rishi's GitHub Space</span>
+            </h1>
+            <p class="text-sm code-font text-indigo-400/80 mb-6">github.com/RishiSpace</p>
+        </div>
+
+        <!-- Content -->
+        <div class="space-y-6 text-gray-300 text-lg leading-relaxed">
+            <p>
+                Welcome to the digital frontier of my development journey. This space serves as the central hub for my open-source projects, experimental repositories, and technical documentation. Whether you're here to explore sophisticated codebases or curious about my latest build, you've reached the right destination.
+            </p>
+            <p>
+                My GitHub Space is a reflection of my passion for building scalable solutions, exploring new technologies, and contributing to the global developer community. From web applications to deep-system explorations, every repo here tells a story of problem-solving and innovation.
+            </p>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="mt-12">
+            <p class="text-sm text-gray-400 mb-4 font-medium uppercase tracking-widest">To explore more visit the</p>
+            <a href="https://github.com/RishiSpace" target="_blank" class="inline-flex items-center px-8 py-4 bg-indigo-600 text-white font-bold rounded-xl btn-hover space-x-3">
+                <i data-lucide="external-link" class="w-5 h-5"></i>
+                <span>GitHub Profile</span>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer Info -->
+    <footer class="mt-12 text-gray-500 text-sm flex items-center space-x-4">
+        <span class="flex items-center"><i data-lucide="code" class="w-4 h-4 mr-1"></i> Built with Passion</span>
+        <span>•</span>
+        <span class="flex items-center"><i data-lucide="cpu" class="w-4 h-4 mr-1"></i> git.rishispace.dev</span>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Background Particle System
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function initCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.5 - 0.25;
+                this.speedY = Math.random() * 0.5 - 0.25;
+                this.opacity = Math.random() * 0.5 + 0.2;
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x > canvas.width) this.x = 0;
+                else if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                else if (this.y < 0) this.y = canvas.height;
+            }
+
+            draw() {
+                ctx.fillStyle = `rgba(139, 92, 246, ${this.opacity})`;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function createParticles() {
+            const count = Math.floor((canvas.width * canvas.height) / 10000);
+            particles = [];
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', () => {
+            initCanvas();
+            createParticles();
+        });
+
+        initCanvas();
+        createParticles();
+        animate();
+    </script>
 </body>
 </html>
